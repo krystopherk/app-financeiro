@@ -1,16 +1,14 @@
-# app_financas
+# App Financeiro - Flutter & Firebase
 
-A new Flutter project.
+Este é um projeto de controle financeiro pessoal desenvolvido como parte dos meus estudos em **Análise e Desenvolvimento de Sistemas (ADS)**.
 
-## Getting Started
+## 🚀 Funcionalidades
+- **Gestão de Anos e Meses:** Organização automática por ano e mês.
+- **Firebase Sync:** Sincronização em tempo real com Firestore.
+- **Cripto Dashboard:** Cotações reais de BTC, ETH e USDT via API.
+- **Relatórios:** Geração de PDF detalhado por categoria.
 
-This project is a starting point for a Flutter application.
-
-A few resources to get you started if this is your first Flutter project:
-
-- [Lab: Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Cookbook: Useful Flutter samples](https://docs.flutter.dev/cookbook)
-
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+## 🛠️ Como rodar o projeto
+1. Clone o repositório.
+2. Execute `flutter pub get`.
+3. **Importante:** Por questões de segurança, os arquivos de configuração do Firebase (`google-services.json`) não foram enviados. Você deve configurar seu próprio projeto no console do Firebase e baixar suas chaves.
